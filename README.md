@@ -1,9 +1,46 @@
-# Amazon ML Challenge – Preparation Guide (2025 Edition)
+# Amazon ML Challenge 2025 – Complete Guide
 
-> This document is a comprehensive prep guide for the **Amazon ML Challenge 2025**.  <br>
+> This repository contains a **detailed preparation guide** for the [Amazon ML Challenge 2025](https://unstop.com/hackathons/amazon-ml-challenge-2025-amazon-1560375).  
+It includes **official details (eligibility, process, rewards, dates)** and a **prep roadmap** with important topics, past problems, and solution links.
 
-It covers important topics, team-building strategies, previous year problem statements, solution links, and a step-by-step prep plan. <br>
 [Join our Telegram](https://t.me/vijaykushal)
+
+## 📌 Official Contest Details
+
+### 📝 Eligibility
+- Open to **full-time students** enrolled in technical degree programs:  
+  B.E / B.Tech / M.E / M.Tech / MS / PhD (all branches).  
+- **Graduation Years:** Typically **2026 & 2027** batches (check official Unstop page for exact years).  
+- **Team Size:** 3–4 members.  
+- All members must belong to the same institute.  
+- Each student can be part of **only one team**.  
+
+---
+
+### 🚀 Application Process
+1. Register for the challenge before the deadline.  
+2. Form a team (3–4 members) and fill out details.  
+3. Once the challenge opens, download the dataset + problem statement.  
+4. Build and submit your ML model within the submission window.  
+5. Top teams are shortlisted for the **Grand Finale** based on leaderboard + evaluation.  
+6. Finalists present their solutions virtually to Amazon judges.  
+
+---
+
+### 🏆 Rewards
+- **Cash Prizes** for winning teams.  
+- **Pre-Placement Interview (PPI)** or **internship opportunities** at Amazon for top performers.  
+- **Certificates** of participation for all valid submissions.  
+
+---
+
+### 📅 Tentative Timeline (2025)
+*(Exact dates will be updated on Unstop – below is a reference from past editions)*
+
+- **Registration Deadline:** 9th Oct'25
+- **Challenge Window:** 11th to 13th Oct'25 (3 days)  
+- **Grand Finale:** 17th Oct'25  
+
 ---
 
 ## 📌 1. Key Topics & Skills to Master
